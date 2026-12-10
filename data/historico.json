@@ -1298,5 +1298,11 @@
     "termica_mw": 1125.38,
     "otros_mw": 15.43,
     "importacion_colombia_mw": 6.46
+  },
+  {
+    "cota": 2127.05,
+    "caudal": 100.01,
+    "caudal_ccs": 236.67,
+    "fecha": "2026-12-09"
   }
 ]
