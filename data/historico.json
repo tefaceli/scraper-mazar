@@ -1404,5 +1404,12 @@
     "termica_mw": 1131.32,
     "otros_mw": 18.64,
     "importacion_colombia_mw": 5.6
+  },
+  {
+    "hidraulica_mw": 3378.03,
+    "termica_mw": 1104.58,
+    "otros_mw": 24.04,
+    "importacion_colombia_mw": 6.03,
+    "fecha": "2026-12-20"
   }
 ]
