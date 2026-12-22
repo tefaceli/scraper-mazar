@@ -1411,5 +1411,11 @@
     "otros_mw": 24.04,
     "importacion_colombia_mw": 6.03,
     "fecha": "2026-12-20"
+  },
+  {
+    "cota": 2129.53,
+    "caudal": 140.98,
+    "caudal_ccs": 610.21,
+    "fecha": "2026-12-21"
   }
 ]
