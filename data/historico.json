@@ -1503,6 +1503,10 @@
     "cota": 2130.7,
     "caudal": 60.87,
     "caudal_ccs": 209.75,
-    "fecha": "2026-12-29"
+    "fecha": "2026-12-29",
+    "hidraulica_mw": 3335.37,
+    "termica_mw": 1089.99,
+    "otros_mw": 24.63,
+    "importacion_colombia_mw": 5.54
   }
 ]
